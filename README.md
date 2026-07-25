@@ -1,88 +1,161 @@
-# Hi, I'm Komi Amewu 👋
+# 🛡️ Home Security Operations Center (Home SOC)
 
-## Cybersecurity Analyst | U.S. Army Veteran | Active Secret Security Clearance
+## Overview
 
-Welcome to my GitHub!
+This repository documents the development of my personal Home Security Operations Center (SOC), where I build practical cybersecurity skills through hands-on labs, security investigations, and defensive security projects.
 
-I'm a cybersecurity professional with an Active Secret Security Clearance, CompTIA Security+ certification, and hands-on experience building a Home Security Operations Center (SOC). I'm currently completing my Bachelor of Science in Cybersecurity at the University of Maryland Global Campus.
-
-My goal is to build practical cybersecurity skills through real-world projects focused on security operations, endpoint protection, network analysis, and incident response.
+The objective is to simulate enterprise security environments while developing experience in Windows administration, endpoint protection, log analysis, network monitoring, incident response, and threat detection.
 
 ---
 
-## About Me
+# Objectives
 
-- 🇺🇸 U.S. Army Veteran
-- 🔐 Active Secret Security Clearance
-- 🛡️ CompTIA Security+ (SY0-701)
-- 🎓 B.S. in Cybersecurity (Expected 2026)
-- 📍 Germantown, Maryland
+- Build a Windows security lab
+- Analyze Windows Event Logs
+- Investigate authentication events
+- Configure Microsoft Defender
+- Learn Microsoft Intune
+- Practice PowerShell
+- Capture network traffic
+- Perform vulnerability assessments
+- Document investigations
+- Develop SOC analyst skills
 
 ---
 
-## Technical Skills
+# Lab Environment
 
-### Security Operations
-- Security Monitoring
-- Incident Analysis
-- Threat Detection
-- Vulnerability Assessment
-- Endpoint Security
+## Hardware
 
-### Microsoft Security
+- Apple MacBook M4
+- 16 GB RAM
+
+## Virtualization
+
+- UTM
+- Windows 11 ARM
+
+## Security Tools
+
+- Windows Event Viewer
 - Microsoft Defender
 - Microsoft Intune
 - Microsoft Entra ID
-- Windows Event Viewer
-
-### Networking
 - Wireshark
 - Nmap
-- TCP/IP
-- DNS
-- DHCP
-
-### Systems
-- Windows 10/11
-- Windows Server
-- Linux
-- Virtualization
-
-### Scripting
+- CyberChef
 - PowerShell
 
 ---
 
-## Current Projects
+# Security Investigations
 
-- 🛡️ Home Security Operations Center (SOC)
-- 🪟 Windows Security Lab
-- 🔎 Windows Event Log Analysis
-- 🌐 Network Traffic Analysis
-- ⚙️ Microsoft Intune Lab
-- 🛡️ Microsoft Defender Lab
+## Windows Authentication Investigation
+
+### Objective
+
+Analyze Windows authentication events to understand how Windows records successful logins.
+
+### Tools
+
+- Event Viewer
+- Windows Security Logs
+
+### Findings
+
+- Investigated Event ID 4624
+- Identified successful user logon events
+- Examined different Windows logon types
+- Documented authentication activity
+
+### Skills Demonstrated
+
+- Log Analysis
+- Windows Security
+- Incident Documentation
 
 ---
 
-## Currently Learning
+## CyberChef Data Analysis
 
-- Microsoft Sentinel
-- Splunk
-- Active Directory
+### Objective
+
+Practice encoding, decoding, hashing, and data transformation techniques used in cybersecurity investigations.
+
+### Tools
+
+- CyberChef
+
+### Activities
+
+- Base64 Encoding
+- Base64 Decoding
+- Hexadecimal Conversion
+- Hash Analysis
+- Data Transformation
+
+### Skills Demonstrated
+
+- Data Analysis
+- Digital Forensics Fundamentals
+- Encoding & Decoding
+
+---
+
+## Windows Security Configuration
+
+### Objective
+
+Configure a secure Windows environment.
+
+### Activities
+
+- Installed Windows 11 VM
+- Created administrator account
+- Created standard user account
+- Configured Microsoft Defender
+- Applied Windows Updates
+
+### Skills Demonstrated
+
+- Windows Administration
+- Endpoint Security
+- System Hardening
+
+---
+
+# Skills Developed
+
+- Windows Administration
+- Endpoint Protection
+- Security Monitoring
+- Incident Analysis
+- Log Analysis
+- Network Security
+- Microsoft Defender
+- Microsoft Intune
+- Microsoft Entra ID
+- CyberChef
+- Wireshark
+- Nmap
+- PowerShell
+
+---
+
+# Future Projects
+
+- Active Directory Lab
+- Windows Server
 - Sysmon
-- PowerShell Automation
+- Microsoft Sentinel
+- Splunk SIEM
+- Wazuh
 - Threat Hunting
-- MITRE ATT&CK Framework
+- Incident Response
+- MITRE ATT&CK Mapping
 
 ---
 
-## Career Goal
+# About Me
 
-Seeking opportunities as a Cybersecurity Analyst or SOC Analyst where I can help protect enterprise systems while continuing to grow my technical skills.
-
----
-
-## Connect With Me
-
-- LinkedIn: https://linkedin.com/in/komi-amewu-a9604536b
-- Email: Komi.amewu84@gmail.com
+I'm a U.S. Army Veteran with an Active Secret Security Clearance and CompTIA Security+ certification. I am currently completing my Bachelor of Science in Cybersecurity at the University of Maryland Global Campus while building practical cybersecurity experience through hands-on projects and continuous learning.
